@@ -1,0 +1,43 @@
+---
+title: "Link Loom — Turning Browser Bookmarks into a Searchable Knowledge Map"
+publishedAt: "2026-07-23"
+summary: "Designed and built an AI bookmark workspace that clusters, renames, cleans, and semantically searches years of saved links."
+images:
+  - "/images/projects/link-loom/link-loom-homepage.png"
+team:
+  - name: "Eric Swanson"
+    role: "Product Designer & Full-Stack Engineer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/ericsdesign"
+tags: ["chrome extension", "next.js", "fastify", "supabase", "openai", "pgvector", "aws lambda", "sqs"]
+---
+
+# Overview
+
+Link Loom is an intelligent bookmark workspace for people whose saved tabs have outgrown folders. It imports a Chrome bookmark tree, analyzes the meaning of each page, proposes a navigable hierarchy, and lets the user review the result before anything changes in the browser.
+
+I designed and developed the full product across a Chrome extension, a Next.js dashboard and marketing site, and a Fastify processing backend. The experience combines semantic retrieval with practical maintenance tools so a bookmark library becomes useful context again instead of an archive.
+
+<div className="hover:cursor-pointer mb-8">
+  <a href="https://linkloom.org" target="_blank" rel="noopener noreferrer" className="hover:cursor-pointer inline-block px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition-colors">
+    Visit Link Loom
+  </a>
+</div>
+
+## Key Features
+
+- **Semantic organization:** OpenAI embeddings and recursive clustering group links by subject instead of relying only on titles or URLs
+- **Human-in-the-loop review:** Users preview the proposed tree before applying changes to Chrome
+- **Meaning-based search:** PostgreSQL and pgvector retrieve a half-remembered resource by concept
+- **Safe browser changes:** A journaled apply process supports resumable operations, guarded cleanup, and rollback
+- **Link maintenance:** Duplicate detection, dead-link review, and smart renaming reduce accumulated clutter
+- **Production pipeline:** Supabase persists user data while SQS and AWS Lambda handle scalable background processing
+
+## Product and Engineering Decisions
+
+The extension is responsible for capture and browser-native changes; the dashboard is optimized for retrieval and account management. Shared URL embeddings are cached by hash to reduce repeat AI work while user-specific titles, notes, and organization stay partitioned by account.
+
+## Outcome
+
+Link Loom ships a working Chrome extension and a production web experience with free and lifetime-Pro tiers. More importantly, it demonstrates how AI can handle the first pass of a tedious organization problem without taking the final decision away from the user.
+
