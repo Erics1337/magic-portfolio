@@ -1,0 +1,37 @@
+---
+title: "Yoga Flow — An AI-Assisted Yoga Sequence Builder and Practice App"
+publishedAt: "2026-07-17"
+summary: "Created a cross-platform yoga app that helps people generate, edit, save, and follow personalized practices with visual and audio guidance."
+images:
+  - "/images/projects/yoga-flow/yoga-flow-app.png"
+team:
+  - name: "Eric Swanson"
+    role: "Independent Product Designer & Engineer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/ericsdesign"
+tags: ["react native", "expo", "supabase", "ai generation", "revenuecat", "i18n", "mobile design"]
+---
+
+# Overview
+
+Yoga Flow is a cross-platform practice companion for building yoga sequences around the time, style, focus, pace, and physical considerations that matter that day. Users can start from a curated routine, ask AI to design a sequence, or build one pose by pose from the library.
+
+I designed and engineered the product end to end, from the mobile interaction system and multilingual content to cloud sync, AI generation, subscription access, and store-ready release infrastructure.
+
+## Key Features
+
+- **Flexible sequence creation:** Generate a practice from an intention or fine-tune duration, style, focus, pace, intensity, and comfort needs
+- **Hands-on editor:** Add, reorder, group, and modify poses, rounds, sides, and breath counts before practicing
+- **Guided practice mode:** Large visual cues, progress and time remaining, next-pose previews, haptics, and configurable audio coaching
+- **Pose library and saved flows:** Search poses, begin with built-in sequences, and sync custom practices across devices
+- **Safer transitions:** Sequence validation identifies awkward pose paths and suggests bridge poses or nearby edits
+- **Multilingual foundation:** Localized product copy supports English, Spanish, and Brazilian Portuguese
+
+## Technical Approach
+
+Yoga Flow uses React Native and Expo Router for a native iOS and Android experience, Supabase for authentication and cloud persistence, and a server-side generation pipeline for structured AI sequences. RevenueCat manages subscriptions and generation entitlements, while Sentry and automated tests support production reliability.
+
+## Outcome
+
+The result is a complete consumer mobile product rather than a simple pose timer: discovery, creation, editing, guided practice, payments, account management, and resilient AI generation all share one calm visual system.
+

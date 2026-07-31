@@ -48,12 +48,12 @@ export async function generateMetadata(
 
 // Curated list of work projects to show on the homepage (in order)
 const CURATED_WORK_PROJECTS = [
-    'Beyond the FAQ: Building a Multi-Tenant Virtual Manager with LangChain and Makerkit',
-    'Transforming Financial Education: How I Automated Certification for 2,000+ Exit Planning Advisors',
-    'Securing High-End Bicycle Deliveries at America\'s First Bike-Only Logistics Company',
-    'Enhancing Web Accessibility for the NIH National Heart Lung and Blood Institute',
+    'ThirdTone — Personalized Sound Medicine Across Mobile, Web, and AI',
+    'Link Loom — Turning Browser Bookmarks into a Searchable Knowledge Map',
+    'Yoga Flow — An AI-Assisted Yoga Sequence Builder and Practice App',
+    'TeamCrest — AI-Powered Workforce Operations for Hourly Teams',
     'Building the Future of Customer Service: Enterprise AI Call Center Platform at Nularian',
-    'Building a Lightning-Fast Search Engine for California\'s $300B Transportation Projects'
+    'Enhancing Web Accessibility for the NIH National Heart Lung and Blood Institute'
 ];
 
 // Curated list of blog posts to show on the homepage (in order)

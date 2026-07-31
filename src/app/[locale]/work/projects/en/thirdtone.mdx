@@ -1,0 +1,35 @@
+---
+title: "ThirdTone — Personalized Sound Medicine Across Mobile, Web, and AI"
+publishedAt: "2026-07-29"
+summary: "Built a cross-platform sound-medicine product spanning a personalized mobile experience, editorial website, content operations, and a media delivery pipeline."
+images:
+  - "/images/projects/thirdtone/thirdtone-mobile.webp"
+team:
+  - name: "Eric Swanson"
+    role: "Lead Full-Stack Engineer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/ericsdesign"
+tags: ["react native", "expo", "next.js", "astro", "convex", "ai personalization", "cloudflare r2"]
+---
+
+# Overview
+
+ThirdTone is a precision sound-medicine platform designed to turn a rich library of tones, journeys, and collections into a personal daily listening practice. I built across the product ecosystem: an Expo mobile app, a Next.js operations portal, an editorial marketing site, the Convex backend, and the media infrastructure that connects them.
+
+The central product challenge was to make personalization feel calm and human while coordinating complex systems behind the scenes. A short onboarding captures each listener's goals, an AI layer scores the content library against those goals, and the app turns those signals into daily recommendations and narrative cards.
+
+## What I Built
+
+- **Personalized mobile experience:** Onboarding, daily protocols, audio playback, progress tracking, discovery, favorites, and account management across iOS and Android
+- **AI recommendation layer:** Goal-aware content scoring and daily narrative cards delivered through an OpenRouter-backed personalization workflow
+- **Content operations:** A Next.js admin application for managing audio, imagery, categories, tags, and AI-assisted metadata
+- **Media pipeline:** Direct uploads to Cloudflare R2, FFmpeg transcoding to streaming-friendly formats, waveform generation, and protected signed delivery
+- **Editorial website:** An Astro marketing and journal experience with configurable sections and editor-managed content
+
+## Technical Approach
+
+The product is organized as a Bun workspace with thin mobile and admin screens, shared domain hooks, and a Convex backend divided by business capability. Clerk provides authentication, RevenueCat manages subscriptions, Sentry and Mixpanel cover quality and product signals, and scheduled backend jobs coordinate personalization and notifications.
+
+## Outcome
+
+ThirdTone now has a cohesive foundation for acquisition, content operations, subscription access, and a personalized listening habit. The system gives editors control over the catalog while keeping the listener experience focused, tactile, and intentionally quiet.
